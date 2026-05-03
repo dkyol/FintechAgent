@@ -105,7 +105,7 @@ print(">>>      - Does the retrieved context actually contain the answer?")
 print(">>>      - Did the LLM hallucinate, or was the context itself wrong?")
 print(">>>")
 print(">>>   This is the debugging superpower of observability:")
-print(">>>   wrong answer → open trace → find the exact failing step.\n")
+print(">>>   wrong answer -> open trace -> find the exact failing step.\n")
 
 # ---------------------------------------------------------------------------
 # 3. SEGMENT 4: Tagging runs for comparison
